@@ -44,7 +44,6 @@
   "ResourceOrderSettings":[
     {"name":"fnt_menu","order":1,"path":"fonts/fnt_menu/fnt_menu.yy",},
     {"name":"Nota_1","order":14,"path":"notes/Nota_1/Nota_1.yy",},
-    {"name":"Nota","order":12,"path":"notes/Nota/Nota.yy",},
     {"name":"Note3","order":13,"path":"notes/Note3/Note3.yy",},
     {"name":"obj_ally","order":2,"path":"objects/obj_ally/obj_ally.yy",},
     {"name":"obj_boot","order":8,"path":"objects/obj_boot/obj_boot.yy",},
