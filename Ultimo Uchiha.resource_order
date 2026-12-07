@@ -53,7 +53,6 @@
     {"name":"obj_debug","order":10,"path":"objects/obj_debug/obj_debug.yy",},
     {"name":"obj_dummy","order":2,"path":"objects/obj_dummy/obj_dummy.yy",},
     {"name":"obj_entidade_inimigo","order":2,"path":"objects/obj_entidade_inimigo/obj_entidade_inimigo.yy",},
-    {"name":"obj_entidade_player","order":1,"path":"objects/obj_entidade_player/obj_entidade_player.yy",},
     {"name":"obj_env","order":7,"path":"objects/obj_env/obj_env.yy",},
     {"name":"obj_environment_fx","order":8,"path":"objects/obj_environment_fx/obj_environment_fx.yy",},
     {"name":"obj_fog","order":4,"path":"objects/obj_fog/obj_fog.yy",},

@@ -106,7 +106,6 @@
     {"id":{"name":"obj_debug","path":"objects/obj_debug/obj_debug.yy",},},
     {"id":{"name":"obj_dummy","path":"objects/obj_dummy/obj_dummy.yy",},},
     {"id":{"name":"obj_entidade_inimigo","path":"objects/obj_entidade_inimigo/obj_entidade_inimigo.yy",},},
-    {"id":{"name":"obj_entidade_player","path":"objects/obj_entidade_player/obj_entidade_player.yy",},},
     {"id":{"name":"obj_entidade","path":"objects/obj_entidade/obj_entidade.yy",},},
     {"id":{"name":"obj_env","path":"objects/obj_env/obj_env.yy",},},
     {"id":{"name":"obj_environment_fx","path":"objects/obj_environment_fx/obj_environment_fx.yy",},},
