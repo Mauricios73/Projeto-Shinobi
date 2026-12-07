@@ -1,0 +1,42 @@
+{
+  "$GMTileSet":"v1",
+  "%Name":"tl_oak_tileset",
+  "autoTileSets":[],
+  "macroPageTiles":{
+    "SerialiseHeight":44,
+    "SerialiseWidth":84,
+    "TileCompressedData":[
+      -86,0,16,2,1,2,3,4,3,4,1,2,3,4,1,2,3,4,5,-68,0,16,34,33,34,35,36,35,36,33,34,35,36,33,34,35,36,37,-68,
+      0,-2,66,14,67,66,67,66,67,66,67,66,67,66,67,66,68,69,-3426,0,
+    ],
+    "TileDataFormat":1,
+  },
+  "name":"tl_oak_tileset",
+  "out_columns":32,
+  "out_tilehborder":2,
+  "out_tilevborder":2,
+  "parent":{
+    "name":"Tile Oak",
+    "path":"folders/Tile/Tile Oak.yy",
+  },
+  "resourceType":"GMTileSet",
+  "resourceVersion":"2.0",
+  "spriteId":{
+    "name":"TX_Tileset_Ground",
+    "path":"sprites/TX_Tileset_Ground/TX_Tileset_Ground.yy",
+  },
+  "spriteNoExport":false,
+  "textureGroupId":{
+    "name":"Default",
+    "path":"texturegroups/Default",
+  },
+  "tileAnimationFrames":[],
+  "tileAnimationSpeed":15.0,
+  "tileHeight":16,
+  "tilehsep":0,
+  "tilevsep":0,
+  "tileWidth":16,
+  "tilexoff":0,
+  "tileyoff":0,
+  "tile_count":1024,
+}
